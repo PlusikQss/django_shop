@@ -2,7 +2,7 @@ from django.shortcuts import render
 
 
 def home(request):
-    return render(request, "home.html")
+    return render(request, "catalog/home.html")
 
 
 def contacts(request):
@@ -12,11 +12,10 @@ def contacts(request):
         name = request.POST.get("name")
         message = request.POST.get("message")
 
-        # Выводим в консоль (как в прошлой домашке, по желанию)
+        # Выводим в консоль
         print(f"Получено сообщение от {name}: {message}")
 
         success_message = "Спасибо! Ваше сообщение отправлено."
 
-    return render(request, "contacts.html", {"success_message": success_message})
+    return render(request, "catalog/contacts.html", {"success_message": success_message})
 # Verified
-
