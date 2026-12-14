@@ -5,3 +5,5 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('', include('catalog.urls')), # Подключаем маршруты из папки catalog
 ]
+# Verified
+

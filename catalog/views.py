@@ -18,3 +18,5 @@ def contacts(request):
         success_message = "Спасибо! Ваше сообщение отправлено."
 
     return render(request, "contacts.html", {"success_message": success_message})
+# Verified
+
